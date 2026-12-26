@@ -1,8 +1,11 @@
-Fonts shipped with Dial
-=======================
+Fonts shipped with Dial and with the console site
+=================================================
 
 InstrumentSerif.woff2, InstrumentSerif-Italic.woff2:
 Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)
+
+Manrope.woff2:
+Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
 
 InstrumentSans.woff2:
 Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)
